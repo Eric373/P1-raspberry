@@ -16,7 +16,6 @@ Este proyecto es el punto de partida para interactuar con componentes electróni
 | :--- | :--- | :--- |
 | 1 | Raspberry Pi | Modelos 3, 4 o Zero |
 | 1 | LED | Cualquier color |
-| 1 | Resistencia 220-330 Ω | Protección obligatoria |
 | - | Jumpers y Protoboard | Para conexiones físicas |
 
 ## Esquema de Conexión
