@@ -23,7 +23,6 @@ A diferencia de un secuenciador de luces simple, este proyecto utiliza un "semá
 | 1 | LED Rojo | Indicador de Detener |
 | 1 | LED Amarillo | Indicador de Precaución |
 | 1 | LED Verde | Indicador de Siga |
-| 3 | Resistencia 220-330 Ω | Una para cada LED, obligatorio |
 | - | Jumpers y Protoboard | Para conexiones físicas |
 
 ## Esquema de Conexión
